@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Cloud Storage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>☁️ Cloud Storage System</h2>
+        <button onclick="logout()">🚪 Logout</button>
+        <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    </div>
+
+    <div class="menu">
+        <a href="create-folder.html"><button>📁 Create Folder</button></a>
+        <a href="upload-files.html"><button>📥 Upload Files</button></a>
+        <a href="download-files.html"><button>📤 Download Files</button></a>
+    </div>
+
+    <div class="content">
+        <h1>Welcome, <span id="userDisplay"></span> ☁️</h1>
+        <p>Manage your files securely in the cloud.</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

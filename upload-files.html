@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Files | Cloud Storage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>📥 Upload Files</h2>
+        <a href="dashboard.html"><button>🏠 Back to Dashboard</button></a>
+    </div>
+
+    <div class="content">
+        <h1>Upload Files</h1>
+        <select id="folderSelect"></select>
+        <input type="file" id="fileUpload" multiple>
+        <button onclick="uploadFiles()">⬆️ Upload</button>
+        <ul id="uploadedFiles"></ul>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
